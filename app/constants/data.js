@@ -274,6 +274,20 @@ const projects = [
       "A live readiness dashboard shared by every device. Overdue aircraft are blocked from takeoff automatically, and 55 automated tests cover the full maintenance cycle.",
   },
   {
+    name: "Fleet Defect Automation with n8n",
+    img: "/Projects/fleet-n8n.png",
+    github: `${GH}/fleet-defect-automation-n8n`,
+    featured: true,
+    category: "ml",
+    tech: ["n8n", "Ollama", "LLM Structured Outputs", "REST API", "Telegram"],
+    problem:
+      "Aircraft defects are reported in plain words, by chat or on paper, and someone has to retype each one into the maintenance system, so reports are slow and can get lost between shifts.",
+    approach:
+      "An n8n workflow takes the report from a web form or Telegram, a local LLM turns it into JSON with a fixed schema, and code checks it against the real fleet before anything is written. Unclear reports wait for the chief engineer's decision (human in the loop); a second workflow sends the commander a daily fleet summary.",
+    result:
+      "Tested end to end: a clear report opened a HIGH-urgency work order in Sky Sync by itself, and a report with no tail number was routed to the chief engineer, corrected, then opened.",
+  },
+  {
     name: "Breast Cancer Prediction",
     img: "/Projects/breast-cancer.png",
     github: `${GH}/Data-classification-by-using-xgboost`,
