@@ -202,7 +202,7 @@ const About = () => {
                   {personalInfo.languages.map((lang, index) => (
                     <div key={index} className="p-4 px-6 glass-card flex justify-between items-center">
                       <span className="text-[16px] font-bold" style={{ color: 'var(--textColor)' }}>{lang.name}</span>
-                      <span className="text-[14px] font-medium px-4 py-1 rounded-full bg-[rgba(200, 162, 90, 0.08)]" style={{ color: 'var(--mainColor)' }}>{lang.level}</span>
+                      {lang.level && <span className="text-[14px] font-medium px-4 py-1 rounded-full bg-[rgba(200, 162, 90, 0.08)]" style={{ color: 'var(--mainColor)' }}>{lang.level}</span>}
                     </div>
                   ))}
                 </div>

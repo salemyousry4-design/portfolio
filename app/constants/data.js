@@ -5,7 +5,6 @@ import {
   SiScikitlearn,
   SiTensorflow,
 } from "react-icons/si";
-import { FaAws } from "react-icons/fa";
 import {
   MdShowChart,
   MdCategory,
@@ -18,8 +17,6 @@ import {
   MdTune,
   MdInsertChart,
   MdBolt,
-  MdAutorenew,
-  MdMonitorHeart,
   MdHandshake,
   MdSyncAlt,
   MdPublic,
@@ -38,7 +35,7 @@ const personalInfo = {
   name: "Salem Yousry Abdelaziz",
   displayName: "Salem Yousry",
   brand: "Salem",
-  title: "AI Automation Engineer | LLM Applications | Business Strategy (MBA)",
+  title: "AI Engineer | AI Automation | LLM Applications & AI Agents | MBA",
   phone: "+201515363773",
   phoneDisplay: "0151 5363773",
   whatsapp: "201515363773",
@@ -51,19 +48,21 @@ const personalInfo = {
   mark: "/salem-mark.png",
   cv: "/Salem_Yousry_Abdelaziz_CV.pdf",
   experienceYears: 4,
-  bio: "MBA-qualified business and strategy consultant moving into AI engineering, with 4 years of business development experience in the restaurant and F&B sector. I build Python applications end to end, from client discovery and requirements to APIs, real-time interfaces, automated tests and retrieval-augmented AI assistants, on a foundation of machine learning (certified, 2026). My edge is turning a messy business problem into a practical AI solution, and explaining it to the people who decide.",
+  bio: "AI engineer with an MBA and 4 years of business development experience in the restaurant and F&B sector. I build LLM applications end to end: voice assistants, multi-agent systems and offline retrieval (RAG) systems, with accuracy enforced in code and measured by automated evaluations, on a foundation of machine learning (certified, 2026). My edge is turning a messy business problem into a practical AI solution, and explaining it to the people who decide.",
   languages: [
-    { name: "Arabic", level: "Native" },
+    { name: "Arabic", level: "" },
     { name: "English", level: "Fluent" },
-    { name: "German", level: "Elementary (A2)" },
+    { name: "German", level: "" },
+    { name: "French", level: "" },
   ],
 };
 
 const hero = {
   greeting: "Hello, I'm",
   roles: [
-    "AI Automation Engineer",
-    "LLM Applications & RAG",
+    "AI Engineer",
+    "LLM Apps & AI Agents",
+    "Multi-Agent Systems & RAG",
     "Business Development & Strategy",
     "MBA · Technology Management",
     "Where Tech Meets Business",
@@ -74,7 +73,7 @@ const hero = {
 
 const qualification = {
   paragraphs: [
-    "An MBA-qualified business and strategy consultant moving into AI engineering. I build LLM applications with retrieval-augmented generation, tool calling and structured outputs, on a solid machine learning foundation: classification, regression, deep learning, NLP and dimensionality reduction.",
+    "An MBA-qualified business consultant turned AI engineer. I build LLM applications with AI agents, tool calling, retrieval-augmented generation and structured outputs, on a solid machine learning foundation: classification, regression, deep learning, NLP and dimensionality reduction.",
     "Most ML projects fail on the business side, not the model side. I bring both: the modeling skills to build the solution, and the commercial judgment to make sure it answers the right question, backed by 4 years of business development in the restaurant and F&B sector.",
   ],
 };
@@ -146,11 +145,11 @@ const skillCategories = [
     ],
   },
   {
-    title: "MLOps on AWS",
+    title: "AI Agents & Automation",
     skills: [
-      { name: "ML Development & Deployment", icon: FaAws },
-      { name: "CI/CD Pipelines", icon: MdAutorenew },
-      { name: "Monitoring & Maintenance", icon: MdMonitorHeart },
+      { name: "Multi-Agent Workflows", icon: MdHub },
+      { name: "LLM Evaluation", icon: MdInsights },
+      { name: "Speech-to-Text & TTS", icon: MdTranslate },
     ],
   },
   {
@@ -167,9 +166,10 @@ const skillCategories = [
   {
     title: "Languages",
     skills: [
-      { name: "Arabic (Native)", icon: MdLanguage },
+      { name: "Arabic", icon: MdLanguage },
       { name: "English (Fluent)", icon: MdLanguage },
-      { name: "German (A2)", icon: MdLanguage },
+      { name: "German", icon: MdLanguage },
+      { name: "French", icon: MdLanguage },
     ],
   },
 ];
@@ -181,7 +181,7 @@ const sphereSkills = [
   "Regression", "Classification", "Clustering",
   "Association Rules", "Reinforcement", "NLP", "Deep Learning",
   "PCA", "Kernel PCA", "LDA", "XGBoost", "Model Selection",
-  "AWS", "MLOps", "CI/CD",
+  "AI Agents", "Multi-Agent", "Tool Calling", "CI/CD",
   "Business Dev", "Consulting", "Go-to-Market", "MBA",
 ];
 
@@ -230,6 +230,34 @@ const certifications = [
 const GH = "https://github.com/salemyousry4-design";
 
 const projects = [
+  {
+    name: "Menem: AI Voice Ordering Assistant",
+    img: "/Projects/menem.png",
+    github: `${GH}/menem-bot`,
+    featured: true,
+    category: "ml",
+    tech: ["Python", "Flask", "LLM Tool Calling", "Speech-to-Text", "Streaming TTS"],
+    problem:
+      "A busy restaurant loses orders and upsells at the counter and on the phone, and staff cannot give every customer a patient, personal conversation.",
+    approach:
+      "Customers scan a QR code and order by voice in Egyptian Arabic. The LLM only calls ordering tools, while prices, the service charge and totals are computed in code; orders flow live to the kitchen and cashier screens, with five staff dashboards.",
+    result:
+      "15/15 on a live evaluation (exact totals, quantity changes, prompt injection, no invented facts), first audio in under 1 second, and about 50% lower model cost after benchmarking three models.",
+  },
+  {
+    name: "BTIC: Offline Multi-Agent AI Tutor",
+    img: "/Projects/btic.png",
+    github: `${GH}/BTIC-DEMO-TUTOR`,
+    featured: true,
+    category: "ml",
+    tech: ["Python", "Ollama", "Multi-Agent", "BM25 + Embeddings", "PyMuPDF"],
+    problem:
+      "Manuals and procedures are long and dense, and general chatbots answer confidently even when the document says something else.",
+    approach:
+      "Six agents (planner, researcher, extractor, instructor, reviewer, translator) teach from any PDF in Arabic or English. Hybrid search with rank fusion; every quote is verified word for word in code, and number and term guards remove anything not in the source.",
+    result:
+      "10/10 on its accuracy exam, an honest \"not in the document\" for out-of-scope questions, and it runs 100% locally, so no document leaves the machine.",
+  },
   {
     name: "Sky Sync AI: Fleet Readiness System",
     img: "/Projects/skysync-ai.png",

@@ -6,13 +6,13 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/deployed_on-Vercel-000000?logo=vercel&logoColor=white)
 
-This is the personal website of **Salem Yousry**, a machine learning engineer with an MBA and 4 years of business development in the restaurant and F&B sector.
+This is the personal website of **Salem Yousry**, an AI engineer with an MBA and 4 years of business development in the restaurant and F&B sector.
 
 ### 🔗 [Visit the live site](https://portfolio-fox-3551.vercel.app)
 
 ## ✨ Highlights
 
-- **Machine learning case studies**: each project is told as *problem → approach → result*, with real metrics, code and live demos
+- **AI and machine learning case studies**: each project is told as *problem → approach → result*, with real metrics, code and live demos
 - **Interactive 3D**: particle fields, a skills globe and network scenes built with React Three Fiber
 - **Light and dark themes**, smooth page transitions (Framer Motion) and a fully responsive layout
 - **Contact form** powered by EmailJS, plus a downloadable CV and certificate
